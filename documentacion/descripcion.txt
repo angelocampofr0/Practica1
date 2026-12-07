@@ -1,0 +1,20 @@
+Nombre: UTDConecta
+
+Problema:
+En la UTD, el control de accesos, la difusión de avisos y los pedidos en la
+cafetería se manejan por separado y de forma poco eficiente. Esto genera filas,
+información que no llega a tiempo a los alumnos y poco control sobre quién
+entra a la universidad.
+
+Objetivo:
+Centralizar en un solo sistema el control de accesos, la publicación de avisos
+(por parte de la universidad y de los alumnos) y el control de pedidos de la
+cafetería, para hacer más ágil y organizada la vida dentro del campus.
+
+Descripción:
+UTDConecta es un sistema web dirigido a los alumnos de la UTD con tres módulos:
+1. Control de accesos: registro y validación de la entrada de los alumnos.
+2. Avisos: generación y consulta de avisos publicados por la universidad y por
+   los propios alumnos.
+3. Cafetería: realización y seguimiento de pedidos para evitar filas y tiempos
+   de espera.
