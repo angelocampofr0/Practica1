@@ -4,10 +4,132 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UTDConecta | Tu universidad conectada</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f3f6fb;
+            color: #263445;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #12345a, #1769aa);
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 19px;
+        }
+
+        main {
+            max-width: 1050px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+        }
+
+        h2 {
+            color: #1769aa;
+            margin-bottom: 15px;
+        }
+
+        .beneficios {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            margin-top: 20px;
+        }
+
+        .tarjeta {
+            flex: 1 1 220px;
+            background: #edf5fc;
+            padding: 22px;
+            border-radius: 10px;
+            border-left: 5px solid #1769aa;
+        }
+
+        .tarjeta h3 {
+            color: #12345a;
+            margin-bottom: 10px;
+        }
+
+        .banner {
+            margin-top: 25px;
+            padding: 35px 20px;
+            border-radius: 12px;
+            background: linear-gradient(120deg, #12345a, #2388ce);
+            color: white;
+            text-align: center;
+        }
+
+        .banner h2 {
+            color: white;
+            font-size: 28px;
+        }
+
+        .boton {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #1769aa;
+            color: white;
+            text-decoration: none;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+
+        .boton:hover {
+            background: #12345a;
+        }
+
+        #contacto {
+            text-align: center;
+        }
+
+        footer {
+            background: #12345a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 35px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 29px;
+            }
+
+            section {
+                padding: 22px;
+            }
+        }
+    </style>
 </head>
+
 <body>
     <header>
-        <h1>UTDConecta: tu campus en un solo lugar</h1>
+        <h1>UTDConecta</h1>
         <p>Tu universidad, más conectada que nunca.</p>
     </header>
 
@@ -17,43 +139,54 @@
             <p>
                 UTDConecta es una plataforma digital diseñada para los
                 estudiantes de la Universidad Tecnológica de Durango.
-            </p>
-            <p>
                 Reúne herramientas para el control de acceso al campus,
                 la consulta de avisos y la gestión de pedidos de cafetería.
             </p>
-            <p>¡Descubre una nueva forma de vivir tu universidad!</p>
+            <a class="boton" href="#contacto">Conoce más</a>
         </section>
 
         <section>
             <h2>¿Por qué utilizar UTDConecta?</h2>
             <p>
-                Porque queremos que los estudiantes tengan una experiencia
+                Queremos que los estudiantes tengan una experiencia
                 universitaria más sencilla, organizada y conectada.
-                UTDConecta reúne servicios importantes en una sola plataforma digital.
+                Estos son algunos de sus principales beneficios:
             </p>
 
-            <h3>Beneficios para los estudiantes</h3>
+            <div class="beneficios">
+                <div class="tarjeta">
+                    <h3>Acceso organizado</h3>
+                    <p>Facilita el control y registro de entradas a las instalaciones universitarias.</p>
+                </div>
 
-            <div>
-                <h4>1. Acceso organizado</h4>
-                <p>Facilita el control y registro de entradas a las instalaciones universitarias.</p>
+                <div class="tarjeta">
+                    <h3>Comunicación inmediata</h3>
+                    <p>Consulta avisos institucionales y comparte información importante con otros alumnos.</p>
+                </div>
 
-                <h4>2. Comunicación inmediata</h4>
-                <p>Consulta avisos institucionales y comparte información importante con otros alumnos.</p>
-
-                <h4>3. Pedidos de cafetería</h4>
-                <p>Organiza tus pedidos y facilita su seguimiento sin complicaciones.</p>
+                <div class="tarjeta">
+                    <h3>Pedidos de cafetería</h3>
+                    <p>Organiza tus pedidos y facilita su seguimiento sin complicaciones.</p>
+                </div>
             </div>
 
-            <div>
-                <img
-                    src="https://placehold.co/900x300/1769aa/ffffff?text=UTDConecta"
-                    alt="Banner promocional de UTDConecta"
-                    width="900"
-                >
+            <div class="banner">
+                <h2>¡Todo tu campus en un solo lugar!</h2>
+                <p>Conecta, organiza y disfruta tu experiencia universitaria.</p>
             </div>
         </section>
+
+        <section id="contacto">
+            <h2>Contáctanos</h2>
+            <p>¿Tienes dudas o quieres conocer más sobre el proyecto?</p>
+            <p>Correo: contacto@utdconecta.example</p>
+            <p>Teléfono: 618 000 0000 (dato ficticio)</p>
+            <a class="boton" href="mailto:contacto@utdconecta.example">Enviar correo</a>
+        </section>
     </main>
+
+    <footer>
+        <p>UTDConecta | Proyecto académico - Universidad Tecnológica de Durango</p>
+    </footer>
 </body>
 </html>
